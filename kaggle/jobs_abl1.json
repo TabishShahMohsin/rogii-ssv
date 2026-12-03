@@ -1,0 +1,132 @@
+[
+ {
+  "tag": "nomom_f0_s0",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "momentum": false,
+   "seed": 0,
+   "fold": 0,
+   "tag": "nomom"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ },
+ {
+  "tag": "nonb_f0_s0",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "neighbour": false,
+   "seed": 0,
+   "fold": 0,
+   "tag": "nonb"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ },
+ {
+  "tag": "nomom_f1_s0",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "momentum": false,
+   "seed": 0,
+   "fold": 1,
+   "tag": "nomom"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ },
+ {
+  "tag": "nonb_f1_s0",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "neighbour": false,
+   "seed": 0,
+   "fold": 1,
+   "tag": "nonb"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ },
+ {
+  "tag": "nomom_f2_s0",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "momentum": false,
+   "seed": 0,
+   "fold": 2,
+   "tag": "nomom"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ },
+ {
+  "tag": "nonb_f2_s0",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "neighbour": false,
+   "seed": 0,
+   "fold": 2,
+   "tag": "nonb"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ },
+ {
+  "tag": "nomom_f3_s0",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "momentum": false,
+   "seed": 0,
+   "fold": 3,
+   "tag": "nomom"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ },
+ {
+  "tag": "nonb_f3_s0",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "neighbour": false,
+   "seed": 0,
+   "fold": 3,
+   "tag": "nonb"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ },
+ {
+  "tag": "nomom_f4_s0",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "momentum": false,
+   "seed": 0,
+   "fold": 4,
+   "tag": "nomom"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ },
+ {
+  "tag": "nonb_f4_s0",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "neighbour": false,
+   "seed": 0,
+   "fold": 4,
+   "tag": "nonb"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ }
+]

@@ -1,0 +1,81 @@
+[
+ {
+  "tag": "wideA_f0_s0",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "seed": 0,
+   "hidden": 64,
+   "mlp": 128,
+   "cost_block": 12,
+   "tag": "wideA",
+   "fold": 0
+  },
+  "est_h": 2.8,
+  "deadline_h": 8.6
+ },
+ {
+  "tag": "ctxB_f0_s0",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "seed": 0,
+   "hidden": 64,
+   "mlp": 128,
+   "ext_back": 4,
+   "ext_fwd": 4,
+   "cost_block": 6,
+   "tag": "ctxB",
+   "fold": 0
+  },
+  "est_h": 5.0,
+  "deadline_h": 8.6
+ },
+ {
+  "tag": "wideA_f2_s0",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "seed": 0,
+   "hidden": 64,
+   "mlp": 128,
+   "cost_block": 12,
+   "tag": "wideA",
+   "fold": 2
+  },
+  "est_h": 2.8,
+  "deadline_h": 8.6
+ },
+ {
+  "tag": "ctxB_f2_s0",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "seed": 0,
+   "hidden": 64,
+   "mlp": 128,
+   "ext_back": 4,
+   "ext_fwd": 4,
+   "cost_block": 6,
+   "tag": "ctxB",
+   "fold": 2
+  },
+  "est_h": 5.0,
+  "deadline_h": 8.6
+ },
+ {
+  "tag": "wideA_f4_s0",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "seed": 0,
+   "hidden": 64,
+   "mlp": 128,
+   "cost_block": 12,
+   "tag": "wideA",
+   "fold": 4
+  },
+  "est_h": 2.8,
+  "deadline_h": 8.6
+ }
+]

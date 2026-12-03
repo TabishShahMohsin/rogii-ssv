@@ -1,0 +1,122 @@
+[
+ {
+  "tag": "swa_f0_s1",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "seed": 1,
+   "fold": 0,
+   "tag": "swa"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ },
+ {
+  "tag": "swa_f1_s1",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "seed": 1,
+   "fold": 1,
+   "tag": "swa"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ },
+ {
+  "tag": "swa_f2_s1",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "seed": 1,
+   "fold": 2,
+   "tag": "swa"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ },
+ {
+  "tag": "swa_f3_s1",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "seed": 1,
+   "fold": 3,
+   "tag": "swa"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ },
+ {
+  "tag": "swa_f4_s1",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "seed": 1,
+   "fold": 4,
+   "tag": "swa"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ },
+ {
+  "tag": "swa_f0_s2",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "seed": 2,
+   "fold": 0,
+   "tag": "swa"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ },
+ {
+  "tag": "swa_f1_s2",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "seed": 2,
+   "fold": 1,
+   "tag": "swa"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ },
+ {
+  "tag": "swa_f2_s2",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "seed": 2,
+   "fold": 2,
+   "tag": "swa"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ },
+ {
+  "tag": "swa_f3_s2",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "seed": 2,
+   "fold": 3,
+   "tag": "swa"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ },
+ {
+  "tag": "swa_f4_s2",
+  "config": {
+   "ema": 0.998,
+   "swa_epochs": 5,
+   "seed": 2,
+   "fold": 4,
+   "tag": "swa"
+  },
+  "est_h": 1.5,
+  "deadline_h": 11.4
+ }
+]
